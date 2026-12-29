@@ -7,6 +7,10 @@
 </head>
 <body>
     <h1>Welcome to Fast-api</h1>
-    <p>This is a simple Fast-api application.</p>
+    {% for post in posts %}
+
+      <h2>{{ post.title }}</h2>
+      <p>{{ post.content }}</p>
+    {% endfor %}
 </body>
 </html>
